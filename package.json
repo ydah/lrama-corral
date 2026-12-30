@@ -16,12 +16,12 @@
     "build:wasm": "bash scripts/build-wasm.sh"
   },
   "dependencies": {
-    "@ruby/wasm-wasi": "^2.10.1",
+    "@ruby/wasm-wasi": "^2.11.0",
     "monaco-editor": "^0.58.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "vite": "^8.4.0"
+    "@playwright/test": "^1.66.1",
+    "vite": "^8.4.6"
   },
   "overrides": {
     "dompurify": "3.5.1"
